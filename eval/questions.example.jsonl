@@ -1,0 +1,5 @@
+{"question":"A1 项目的向量库是什么？","expected_document":"sample.txt"}
+{"question":"A1 后端使用什么框架？","expected_document":"sample.txt"}
+{"question":"默认切分 chunk_size 和 overlap 是多少？","expected_document":"sample.txt"}
+{"question":"检索阶段如何融合向量和关键词结果？","expected_document":"sample.txt"}
+{"question":"A1 包含哪 4 个工具？","expected_document":"sample.txt"}

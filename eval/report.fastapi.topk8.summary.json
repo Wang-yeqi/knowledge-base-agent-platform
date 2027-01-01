@@ -1,0 +1,102 @@
+{
+  "questions_file": "eval/questions.fastapi.jsonl",
+  "timestamp_utc": "2026-12-31T08:52:50.050434+00:00",
+  "mock_ai": false,
+  "llm_model": "deepseek-chat",
+  "judge_enabled": true,
+  "judge_model": "deepseek-chat",
+  "n_questions": 50,
+  "n_loaded": 50,
+  "type_counts": {
+    "answerable": 30,
+    "unanswerable": 10,
+    "multi_hop": 10
+  },
+  "route_counts": {
+    "kb": 50
+  },
+  "error_count": 0,
+  "judge_failure_count": 0,
+  "metrics": {
+    "recall_at_5": 0.9625,
+    "recall_at_5_full_hit_rate": 0.925,
+    "answer_correctness_avg_0_2": 1.825,
+    "answer_correctness_full_rate": 0.875,
+    "answer_correctness_partial_or_full_rate": 0.95,
+    "citation_accuracy": 0.875,
+    "expected_doc_citation_coverage": 0.9375,
+    "refusal_accuracy_unanswerable": 1.0,
+    "false_refusal_rate_on_answerable": 0.125,
+    "grounded_rate": 1.0,
+    "avg_latency_seconds": 1.6690773595368955,
+    "p95_latency_seconds": 2.5328100798302327
+  },
+  "by_type": {
+    "answerable": {
+      "count": 30,
+      "recall_at_5": 1.0,
+      "correctness_avg_0_2": 1.8666666666666667,
+      "correctness_full_rate": 0.9333333333333333,
+      "citation_accuracy": 0.9333333333333333,
+      "refusal_rate": 0.06666666666666667
+    },
+    "unanswerable": {
+      "count": 10,
+      "recall_at_5": null,
+      "correctness_avg_0_2": null,
+      "correctness_full_rate": null,
+      "citation_accuracy": null,
+      "refusal_rate": 1.0
+    },
+    "multi_hop": {
+      "count": 10,
+      "recall_at_5": 0.85,
+      "correctness_avg_0_2": 1.7,
+      "correctness_full_rate": 0.7,
+      "citation_accuracy": 0.7,
+      "refusal_rate": 0.3
+    }
+  },
+  "answer_usage": {
+    "prompt_tokens": 127997,
+    "completion_tokens": 9268,
+    "cache_hit_tokens": 58496,
+    "cache_miss_tokens": 69501
+  },
+  "judge_usage": {
+    "prompt_tokens": 59643,
+    "completion_tokens": 4858,
+    "cache_hit_tokens": 1152,
+    "cache_miss_tokens": 58491
+  },
+  "answer_usage_total_tokens": 137265,
+  "judge_usage_total_tokens": 64501,
+  "cost_estimates_cny": {
+    "answer_peak": 0.21548583999999998,
+    "answer_offpeak": 0.10774291999999999,
+    "judge_peak": 0.15589208000000002,
+    "judge_offpeak": 0.07794604000000001
+  },
+  "pricing": {
+    "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/ (deepseek-flash, 2026-12-31)",
+    "unit": "CNY per million tokens",
+    "peak": {
+      "cache_hit": 0.04,
+      "cache_miss": 2.0,
+      "output": 8.0
+    },
+    "offpeak": {
+      "cache_hit": 0.02,
+      "cache_miss": 1.0,
+      "output": 4.0
+    }
+  },
+  "notes": [
+    "LLM judge uses the same configured model as answer generation.",
+    "Latency is measured sequentially; this is not a 20-concurrency load test.",
+    "answer_question usage for a retry/tool loop may only include the last model call."
+  ],
+  "answer_errors": 0,
+  "unanswerable_rows": 10,
+  "knowledge_rows": 40
+}

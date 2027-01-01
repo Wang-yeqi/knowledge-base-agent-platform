@@ -1,0 +1,162 @@
+[
+  {
+    "filename": "fastapi_tutorial_first-steps.md",
+    "source_path": "docs/zh/docs/tutorial/first-steps.md"
+  },
+  {
+    "filename": "fastapi_tutorial_path-params.md",
+    "source_path": "docs/zh/docs/tutorial/path-params.md"
+  },
+  {
+    "filename": "fastapi_tutorial_query-params.md",
+    "source_path": "docs/zh/docs/tutorial/query-params.md"
+  },
+  {
+    "filename": "fastapi_tutorial_query-params-str-validations.md",
+    "source_path": "docs/zh/docs/tutorial/query-params-str-validations.md"
+  },
+  {
+    "filename": "fastapi_tutorial_path-params-numeric-validations.md",
+    "source_path": "docs/zh/docs/tutorial/path-params-numeric-validations.md"
+  },
+  {
+    "filename": "fastapi_tutorial_query-param-models.md",
+    "source_path": "docs/zh/docs/tutorial/query-param-models.md"
+  },
+  {
+    "filename": "fastapi_tutorial_header-params.md",
+    "source_path": "docs/zh/docs/tutorial/header-params.md"
+  },
+  {
+    "filename": "fastapi_tutorial_header-param-models.md",
+    "source_path": "docs/zh/docs/tutorial/header-param-models.md"
+  },
+  {
+    "filename": "fastapi_tutorial_cookie-params.md",
+    "source_path": "docs/zh/docs/tutorial/cookie-params.md"
+  },
+  {
+    "filename": "fastapi_tutorial_body.md",
+    "source_path": "docs/zh/docs/tutorial/body.md"
+  },
+  {
+    "filename": "fastapi_tutorial_body-fields.md",
+    "source_path": "docs/zh/docs/tutorial/body-fields.md"
+  },
+  {
+    "filename": "fastapi_tutorial_body-multiple-params.md",
+    "source_path": "docs/zh/docs/tutorial/body-multiple-params.md"
+  },
+  {
+    "filename": "fastapi_tutorial_body-nested-models.md",
+    "source_path": "docs/zh/docs/tutorial/body-nested-models.md"
+  },
+  {
+    "filename": "fastapi_tutorial_body-updates.md",
+    "source_path": "docs/zh/docs/tutorial/body-updates.md"
+  },
+  {
+    "filename": "fastapi_tutorial_extra-data-types.md",
+    "source_path": "docs/zh/docs/tutorial/extra-data-types.md"
+  },
+  {
+    "filename": "fastapi_tutorial_extra-models.md",
+    "source_path": "docs/zh/docs/tutorial/extra-models.md"
+  },
+  {
+    "filename": "fastapi_tutorial_response-model.md",
+    "source_path": "docs/zh/docs/tutorial/response-model.md"
+  },
+  {
+    "filename": "fastapi_tutorial_response-status-code.md",
+    "source_path": "docs/zh/docs/tutorial/response-status-code.md"
+  },
+  {
+    "filename": "fastapi_tutorial_handling-errors.md",
+    "source_path": "docs/zh/docs/tutorial/handling-errors.md"
+  },
+  {
+    "filename": "fastapi_tutorial_path-operation-configuration.md",
+    "source_path": "docs/zh/docs/tutorial/path-operation-configuration.md"
+  },
+  {
+    "filename": "fastapi_tutorial_bigger-applications.md",
+    "source_path": "docs/zh/docs/tutorial/bigger-applications.md"
+  },
+  {
+    "filename": "fastapi_tutorial_request-files.md",
+    "source_path": "docs/zh/docs/tutorial/request-files.md"
+  },
+  {
+    "filename": "fastapi_tutorial_request-forms.md",
+    "source_path": "docs/zh/docs/tutorial/request-forms.md"
+  },
+  {
+    "filename": "fastapi_tutorial_request-forms-and-files.md",
+    "source_path": "docs/zh/docs/tutorial/request-forms-and-files.md"
+  },
+  {
+    "filename": "fastapi_tutorial_request-form-models.md",
+    "source_path": "docs/zh/docs/tutorial/request-form-models.md"
+  },
+  {
+    "filename": "fastapi_tutorial_dependencies_index.md",
+    "source_path": "docs/zh/docs/tutorial/dependencies/index.md"
+  },
+  {
+    "filename": "fastapi_tutorial_dependencies_classes-as-dependencies.md",
+    "source_path": "docs/zh/docs/tutorial/dependencies/classes-as-dependencies.md"
+  },
+  {
+    "filename": "fastapi_tutorial_dependencies_sub-dependencies.md",
+    "source_path": "docs/zh/docs/tutorial/dependencies/sub-dependencies.md"
+  },
+  {
+    "filename": "fastapi_tutorial_dependencies_dependencies-in-path-operation-decorators.md",
+    "source_path": "docs/zh/docs/tutorial/dependencies/dependencies-in-path-operation-decorators.md"
+  },
+  {
+    "filename": "fastapi_tutorial_dependencies_global-dependencies.md",
+    "source_path": "docs/zh/docs/tutorial/dependencies/global-dependencies.md"
+  },
+  {
+    "filename": "fastapi_tutorial_dependencies_dependencies-with-yield.md",
+    "source_path": "docs/zh/docs/tutorial/dependencies/dependencies-with-yield.md"
+  },
+  {
+    "filename": "fastapi_tutorial_security_index.md",
+    "source_path": "docs/zh/docs/tutorial/security/index.md"
+  },
+  {
+    "filename": "fastapi_tutorial_security_first-steps.md",
+    "source_path": "docs/zh/docs/tutorial/security/first-steps.md"
+  },
+  {
+    "filename": "fastapi_tutorial_security_get-current-user.md",
+    "source_path": "docs/zh/docs/tutorial/security/get-current-user.md"
+  },
+  {
+    "filename": "fastapi_tutorial_security_simple-oauth2.md",
+    "source_path": "docs/zh/docs/tutorial/security/simple-oauth2.md"
+  },
+  {
+    "filename": "fastapi_tutorial_security_oauth2-jwt.md",
+    "source_path": "docs/zh/docs/tutorial/security/oauth2-jwt.md"
+  },
+  {
+    "filename": "fastapi_tutorial_sql-databases.md",
+    "source_path": "docs/zh/docs/tutorial/sql-databases.md"
+  },
+  {
+    "filename": "fastapi_tutorial_testing.md",
+    "source_path": "docs/zh/docs/tutorial/testing.md"
+  },
+  {
+    "filename": "fastapi_tutorial_cors.md",
+    "source_path": "docs/zh/docs/tutorial/cors.md"
+  },
+  {
+    "filename": "fastapi_tutorial_middleware.md",
+    "source_path": "docs/zh/docs/tutorial/middleware.md"
+  }
+]

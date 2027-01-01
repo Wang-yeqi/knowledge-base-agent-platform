@@ -1,0 +1,15 @@
+A1 项目是一个企业知识库多智能体平台，目标是用 Python 和 AI 技术完成 RAG、工具调用与评测。
+
+后端使用 FastAPI，关系库使用 MySQL 8（通过 SQLAlchemy 访问），向量库使用 Qdrant，缓存使用 Redis。
+大模型默认接入 DeepSeek API，embedding 默认使用 BGE-M3，向量维度为 1024。
+在轻量模式下可以使用 SQLite 和 Qdrant 本地模式，不需要 Docker。
+
+文档入库流程是：解析 PDF、WORD、Markdown 或 TXT，清洗文本，切分，生成 embedding，写入 MySQL 和 Qdrant。
+默认切分 chunk_size 为 800 字符，overlap 为 100 字符；切分时会尽量在句子边界截断。
+
+检索阶段使用向量检索和 BM25 关键词检索，并通过 RRF 融合排序。
+问答阶段会把检索到的片段作为上下文交给大模型，要求模型在答案中标注引用编号，例如 [1]。
+质检 Agent 会检查答案是否包含引用；如果缺少引用，会重试一次。
+
+项目包含 4 个工具：kb_search、calculator、http_fetch、sql_query。
+评测指标包括 recall@5、citation accuracy、answer correctness、refusal accuracy、p95 latency 和 token cost。
